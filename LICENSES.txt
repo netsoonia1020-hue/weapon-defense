@@ -1,4 +1,13 @@
-이 게임에 들어 있는 글꼴과 엔진의 사용 허락
+이 게임에 들어 있는 글꼴·엔진·소리의 사용 허락
+
+== 소리 ==
+효과음: 아래 녹음 모음(모두 CC0, 퍼블릭 도메인)을 겹치고 다듬어 만들었다. https://opengameart.org
+  100 CC0 SFX, 100 CC0 SFX #2, 100 CC0 metal and wood SFX, 25 CC0 bang / firework SFX, 40 CC0 water / splash / slime SFX,
+  75 CC0 breaking / falling / hit SFX, 80 CC0 creature SFX, 80 CC0 RPG SFX, RPG Sound Pack, Interface Sounds,
+  54 Casino sound effects (cards, dice, chips)
+효과음과 배경음의 악기 소리: FluidR3 GM SoundFont, Copyright (c) 2000-2002, 2008 Frank Wen, MIT License
+배경음: 이 게임을 위해 직접 쓴 가락을 ACE-Step 1.5(MIT License)로 연주했다. AI로 만든 소리다.
+목소리: Qwen3-TTS(Apache License 2.0)로 만들었다. AI로 만든 목소리이며 실제 사람의 목소리가 아니다.
 
 == Black Han Sans ==
 Copyright 2015 The Black Han Sans Project Authors (https://github.com/zesstype/Black-Han-Sans)
