@@ -31,7 +31,7 @@ const fit = () => { const b = gameBox(); box.style.width = b.w + 'px'; box.style
 fit(); addEventListener('resize', fit);
 const fail = e => { console.error(e); msg.textContent = '게임을 불러오지 못했습니다.\n새로고침해 주세요. 계속 안 되면 브라우저를 최신으로 올려 주세요.'; };
 // 압축해 둔 엔진(index.wasm.gz)과 게임 자료(index.pck.gz)를 받아서 푼다
-const SIZE = {"index.wasm": 9387768, "index.pck": 18573452}, got = {}, plain = window.fetch.bind(window);
+const SIZE = {"index.wasm": 9387768, "index.pck": 18592179}, got = {}, plain = window.fetch.bind(window);
 const show = () => { const p = Object.values(got).reduce((a, b) => a + b, 0) / Object.values(SIZE).reduce((a, b) => a + b, 0); fill.style.width = Math.min(100, p * 100) + '%'; msg.textContent = p < 1 ? '불러오는 중 ' + Math.floor(p * 100) + '%' : '전장 준비 중'; };
 async function unpack(name) {
   const res = await plain(name + '.gz'); if (!res.ok) throw new Error(name + ' ' + res.status);
