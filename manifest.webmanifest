@@ -1,0 +1,25 @@
+{
+  "id": "/weapon-defense/",
+  "name": "종랜디",
+  "short_name": "종랜디",
+  "description": "카드를 뽑아 인간, 엘프, 오크를 모으고 용족을 깨우는 종족 랜덤 디펜스 게임",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a1030",
+  "theme_color": "#1a1030",
+  "categories": ["games", "entertainment"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "shot-wide.jpg", "sizes": "1920x1080", "type": "image/jpeg", "form_factor": "wide", "label": "전투 화면" },
+    { "src": "shot-tall.jpg", "sizes": "1080x1920", "type": "image/jpeg", "form_factor": "narrow", "label": "전투 화면" }
+  ]
+}

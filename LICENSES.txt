@@ -1,0 +1,275 @@
+이 게임에 들어 있는 글꼴·엔진·소리의 사용 허락
+
+== 소리 ==
+효과음: 아래 녹음 모음(모두 CC0, 퍼블릭 도메인)을 겹치고 다듬어 만들었다. https://opengameart.org
+  100 CC0 SFX, 100 CC0 SFX #2, 100 CC0 metal and wood SFX, 25 CC0 bang / firework SFX, 40 CC0 water / splash / slime SFX,
+  75 CC0 breaking / falling / hit SFX, 80 CC0 creature SFX, 80 CC0 RPG SFX, RPG Sound Pack, Interface Sounds,
+  54 Casino sound effects (cards, dice, chips)
+효과음과 배경음의 악기 소리: FluidR3 GM SoundFont, Copyright (c) 2000-2002, 2008 Frank Wen, MIT License
+배경음: 이 게임을 위해 직접 쓴 가락을 ACE-Step 1.5(MIT License)로 연주했다. AI로 만든 소리다.
+목소리: Qwen3-TTS(Apache License 2.0)로 만들었다. AI로 만든 목소리이며 실제 사람의 목소리가 아니다.
+
+== Black Han Sans ==
+Copyright 2015 The Black Han Sans Project Authors (https://github.com/zesstype/Black-Han-Sans)
+This Font Software is licensed under the SIL Open Font License, Version 1.1. The license text below applies to both fonts.
+
+== Pretendard ==
+Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard),
+with Reserved Font Name Pretendard.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+== Godot Engine ==
+Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+== 몬스터 모형 (Sketchfab) ==
+몬스터 모형: Sketchfab에서 공개된 작품 (HuggingFace codepawl/objaverse-clean-glb 로 받음). 모두 고쳐 썼다(면 줄임, 색과 크기, 걸음 다시 구움).
+
+n0: "Goblin Animations" by codywellman, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/b9705b05dd6c47b29ec943bc096cbf3a
+fast0: "Rhino Animation Walk" by GremorySaiyan, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/a915d9179fe6422b9d669a3a0d726b8e
+tank0: "Generic Lizardman w/ 5 color options (Overlord)" by offline_user, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/59da368357704df582a7302f83ab1ea9
+boss0: "Orc Warrior" by Callan McEntee, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/21eaa407bf164cdea21135a1d1b2b8f3
+n1: "Pumpkinhead !" by Polenta, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/b5d5abdd08f04d23bf044d8246e69a6b
+fast1: "Spider animated character" by TheGameAssets, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/746f5c5173ce4f47ad0970b62ee4106e
+tank1: "Bear Walk Animation 🐻" by Nyilonelycompany, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/bb4cbf36165e47a2a1331be6a968c4f6
+boss1: "Forest Guardian" by Jessie, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/0c07eb6b4be641f0975d2d1a80451cf8
+n2: "Skeleton (Animated)" by One_Boy, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/bd1de4a8153a44fe93e728ca8e06701b
+fast2: "Fennec Fox" by Mr. Bird, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/c2b49407c2864402af1f27a338efcf49
+tank2: "Drugdör The Golem Animated" by Phons, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/19c1855bdb2c4cdc89da2cfb64da48cf
+boss2, tank3: "Fire and Ice Elemental" by Matthias Degroote, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/63bb209abd70430dad8c2bab5caee9a3
+n3: "Imp" by Spinnee, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/4e7cf9b9f42d43529f2fb477f34e4435
+fast3: "Hell Wolf" by Fubbi, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/551f8788eb3f4b09b644ddf9b6f76db8
+boss3: "Fire-Branded Ogre" by ribtibs, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/39cbab6fbaf14ccc87444e06695a1a35
+n4: "Monster Eye Bat" by AcetoneCat, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/a8f779a2778c4c9996b89767409df1a7
+fast4: "Scorpion" by anthonyvanoo, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/4c0fd62d33ab4d2592ee0a1d985a480d
+tank4: "Eyebeast - Animated" by nodoxi, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/b458af2e4e6f4c61849ad4e1d69e89b1
+boss4: "Snake" by bakuwo, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/835eef6febbd46748cd3c39cc5a2f99d
+rich: "Pirate A Chest A" by Tristan, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/94c560bc25c34d4caeabb217bafeb467
+wanted: "Buffalo warrior" by Sinh Nguyễn, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/04252fc8cf8447e3b7a8fed32adacb0f
+
+
+== 화면 그림 (OpenGameArt) ==
+화면 그림. 모두 오려 붙이고 색과 크기를 고쳐 썼다.
+
+"Fantasy UI Elements" by Ravenmore, CC-BY 3.0
+  https://opengameart.org/content/fantasy-ui-elements-by-ravenmore
+"Fantasy Icon Pack" by Ravenmore, CC-BY 3.0
+  https://opengameart.org/content/fantasy-icon-pack-by-ravenmore-0
+"Painterly Spell Icons" parts 1-3 by J. W. Bjerk (eleazzaar), CC-BY 3.0
+  https://opengameart.org/content/painterly-spell-icons-part-1
+"Ruby & Gold UI Pack", CC0
+  https://opengameart.org/content/ruby-gold-ui-pack
+
+승리·패배 문장. 네 모형을 모아 색을 바꾸고 새로 그렸다.
+
+"Medieval Shield" by Digital Goblin, CC-BY 4.0
+  https://sketchfab.com/3d-models/64c665915daf4e50b2d361b9ce52a3e1
+"Angel Wings" by Boooooop, CC-BY 4.0
+  https://sketchfab.com/3d-models/917b4019a1614d179e70cda895fd3f16
+"Chevalier Sword" by rubenve, CC-BY 4.0
+  https://sketchfab.com/3d-models/b2662f2666a844e8a1bd0e7c4a7672d8
+"A regal crown" by Nick Havas, CC-BY 4.0
+  https://sketchfab.com/3d-models/22a8606de16345729947b7ec10c655d4
+"Banner, Flag, Scroll" by Ville Seppanen, CC-BY 3.0 (잘라 붙이고 금줄을 더함)
+  https://opengameart.org/content/banner-flag-scroll
+"Particle Pack" by Kenney, CC0
+  https://opengameart.org/content/particle-pack-80-sprites
+CC-BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+== 월드맵 모형 (Sketchfab) ==
+월드맵 풍경에 쓴 모형들 (game/l/, game/t/dio0~4.webp)
+
+받은 곳: huggingface.co/datasets/codepawl/objaverse-clean-glb (원본은 sketchfab.com, 아래 링크)
+모두 CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): 만든 사람 이름을 게임 안에 밝히면 상업적으로 쓸 수 있다.
+모두 고쳐 썼다(modified): 필요한 조각만 골라 면을 줄이고, 색을 월드에 맞게 다시 칠하고, 구석 그늘을 굽고, 한 장의 그림으로 합쳤다.
+물·용암 폭포, 모닥불 불꽃, 깃발, 차원 문의 소용돌이, 언덕, 풀 포기는 직접 만들었다(models/dioramas.py).
+
+제목 | 만든 사람 | 링크 | 라이선스 | 고침 | 쓴 월드
+Free Low poly Handpainted Environment pack | rosiejarvis | https://sketchfab.com/3d-models/0547757625484262a25ea741735682ae | CC BY 4.0 | modified | 초원, 단풍숲, 설원
+Mushrooms | leha_pu | https://sketchfab.com/3d-models/f9dbd4c34a4f4389bf3901527ecc89a0 | CC BY 4.0 | modified | 단풍숲, 우주
+FREE DOWNLOAD Low poly nature pack | Gostbento | https://sketchfab.com/3d-models/cb45d4926fcb4807bc93126b59325cf8 | CC BY 4.0 | modified | 초원
+Tree Stump stylized | makcutka250 | https://sketchfab.com/3d-models/adb24e49311b48e69a95c3a5324817ec | CC BY 4.0 | modified | 단풍숲
+Low Poly | Tree Assets | | Jacqueline Sweeney | https://sketchfab.com/3d-models/a62bc5ca0f2c480594b195a76f97aa5d | CC BY 4.0 | modified | 단풍숲, 화산, 우주
+mushroom | anyaachan | https://sketchfab.com/3d-models/9d6b66aba431493097f289a6e42f3614 | CC BY 4.0 | modified | 우주
+Handpainted Pine Tree | zal3wa | https://sketchfab.com/3d-models/f4f462de2c864c9a9cf3e5ad645be17c | CC BY 4.0 | modified | 설원
+Stylized hand painted scene | Sander Vander Meiren | https://sketchfab.com/3d-models/30ddd6d6d8a6491d8b52975c19968099 | CC BY 4.0 | modified | 단풍숲
+Low Poly Hand Painted Dungeon Arch | BitGem | https://sketchfab.com/3d-models/0040f94c8efd43639d8010874e4fefb6 | CC BY 4.0 | modified | 초원, 단풍숲, 설원, 화산, 우주
+Medieval house | PetrDostal | https://sketchfab.com/3d-models/17b38f3c830845309474046ee58be7a0 | CC BY 4.0 | modified | 단풍숲
+Fantasy House | LowlyPoly | https://sketchfab.com/3d-models/ed9c83a3f88a4b5682a40e1180ab91e0 | CC BY 4.0 | modified | 초원, 단풍숲
+Medieval castle scene 01 | BlackSpire | https://sketchfab.com/3d-models/83bd872a94d944babcbd1aaf6febfaf1 | CC BY 4.0 | modified | 초원, 설원
+Lowpoly island | alfance | https://sketchfab.com/3d-models/26c3f2f271ab41a5a0c9178ac5304df8 | CC BY 4.0 | modified | 우주
+House | makcutka250 | https://sketchfab.com/3d-models/74797358830a47eb982a0cb69a732461 | CC BY 4.0 | modified | 초원, 단풍숲, 설원
+Windmill Stylized | _Alexandr | https://sketchfab.com/3d-models/a7780e3667954bbf97bb619cb8a3e272 | CC BY 4.0 | modified | 초원
+Stylized Viking Watchtower | niels_couvreur | https://sketchfab.com/3d-models/8e68a2715dd34ae4b679ea8f2f7e368e | CC BY 4.0 | modified | 설원
+Defense Tower (done on a phone with Spacedraw) | hansolocambo | https://sketchfab.com/3d-models/50c9695019c24aa9aaa8653cecfc0d08 | CC BY 4.0 | modified | 초원, 화산
+House (WIP) | Michael Stöter | https://sketchfab.com/3d-models/1f640845afe94c5096ff052d952d7fd1 | CC BY 4.0 | modified | 초원
+Stylized Ancient Archway | Vladyslav Yakovenko | https://sketchfab.com/3d-models/c0ce836f20054484850866c7385b750c | CC BY 4.0 | modified | 설원, 우주
+Low Poly Camp Kit | HenryBoadle | https://sketchfab.com/3d-models/2956e8c9289c43149ffc97ec522d58b2 | CC BY 4.0 | modified | 초원
+Stylized Tower | Seppe Roelandt | https://sketchfab.com/3d-models/cca2d78b04b140ff831978a378684a3c | CC BY 4.0 | modified | 우주
+Dwarf Dungeon Gate | Slayver | https://sketchfab.com/3d-models/c213a02f859c41d989bd85fecebb2b1e | CC BY 4.0 | modified | 화산
+Gate | imperishability | https://sketchfab.com/3d-models/ef97e30879194b7ab1901110c9756b87 | CC BY 4.0 | modified | 단풍숲
+Old fence | Yury Misiyuk | https://sketchfab.com/3d-models/3a98eabc0aa9475db5fcf7fab235751b | CC BY 4.0 | modified | 단풍숲
+Stylized Rocks | MartynaGrek | https://sketchfab.com/3d-models/e5fc4b1e630943d9a453d6b4bcd588b6 | CC BY 4.0 | modified | 초원, 단풍숲, 설원, 우주
+Stylized stones props | Sereda | https://sketchfab.com/3d-models/5aacb1ff1dae459c9a3afb5098f7a571 | CC BY 4.0 | modified | 초원, 단풍숲, 설원, 화산, 우주
+Crystals | PolyToots | https://sketchfab.com/3d-models/0499073f160248adb451bf4135e5f50a | CC BY 4.0 | modified | 우주
+Stylized Crystal | LowlyPoly | https://sketchfab.com/3d-models/0a0c75dab0844e7fa5b299d4af858bec | CC BY 4.0 | modified | 우주
+Glowing Crystals | ked182 | https://sketchfab.com/3d-models/cb97c1da9c284f77b1fd0842bd0b26ed | CC BY 4.0 | modified | 설원, 우주
+Low Poly Hand Painted Dungeon Stone Pillar | BitGem | https://sketchfab.com/3d-models/9a75f641b3274d52a05d221a52780aee | CC BY 4.0 | modified | 설원, 우주
+Crystal | rudolfs | https://sketchfab.com/3d-models/d85fe6b4d16a4703879f6924c0cfd227 | CC BY 4.0 | modified | 설원
+Stylized Rocks | carlosbarrera_10 | https://sketchfab.com/3d-models/92997819b67d47c6bc8d3363e8f45e6b | CC BY 4.0 | modified | 설원
+Handpainted Low Poly Pillar | Igor Skugar | https://sketchfab.com/3d-models/36ac4ab1047c410f853f7c5b1e847a80 | CC BY 4.0 | modified | 단풍숲, 화산
+Desert Rocks | MartynaGrek | https://sketchfab.com/3d-models/51676e3e24a640018b4db150cd09cb5e | CC BY 4.0 | modified | 설원, 화산
+Camp Fire | JalenJacobson | https://sketchfab.com/3d-models/b7967d9c16b64f2790b87e5ff8a80b52 | CC BY 4.0 | modified | 초원
+Smartinius Scarecrow Complete Mesh | smartinius | https://sketchfab.com/3d-models/451f6d6c41cb47e5aee8aae4ec082d64 | CC BY 4.0 | modified | 단풍숲
+Barrels | RipeR | https://sketchfab.com/3d-models/71b622c6e4aa4a848d9b6fcdbfc27ad7 | CC BY 4.0 | modified | 초원, 단풍숲
+Fences | HenryBoadle | https://sketchfab.com/3d-models/2980f275af704e579f10869e5b0b3ae5 | CC BY 4.0 | modified | 초원, 설원
+LowPoly Skull | rubaun | https://sketchfab.com/3d-models/fc20b5188e1947aaa081a2750bce9e81 | CC BY 4.0 | modified | 화산
+Low Poly Hand Painted Stone Tomb | BitGem | https://sketchfab.com/3d-models/7c17e84984e34488a845e3e6551b0cfc | CC BY 4.0 | modified | 단풍숲
+Trebuchet - Siege Equipment Assets | Carrigan Raketic | https://sketchfab.com/3d-models/92238482b00944bb9f772c7680b4d2a1 | CC BY 4.0 | modified | 초원
+Stone rock Column, Pillar | Ryan | https://sketchfab.com/3d-models/c7bc16708bf94eb98d56fe90ae9ac0e7 | CC BY 4.0 | modified | 화산
+Forge | Slam | https://sketchfab.com/3d-models/27f787c674e34678913e70d013176fb1 | CC BY 4.0 | modified | 화산
+Stylised Pumpkins | STRAWBERRY CHEETAH | https://sketchfab.com/3d-models/30aae9102e6a43a18e94f31b174db045 | CC BY 4.0 | modified | 단풍숲
+Blue Crystals | Antonio Castro | https://sketchfab.com/3d-models/2a7c720e456f4e319d2e1b5b12e67c53 | CC BY 4.0 | modified | 설원
+Smallrocks1 | DJMaesen | https://sketchfab.com/3d-models/222572f4025f47919d02f1b18739d9a7 | CC BY 4.0 | modified | 화산
+Cyberpunk Rock | 1Angelika_A | https://sketchfab.com/3d-models/92ff94c70b7349b89b013e8128961b09 | CC BY 4.0 | modified | 화산
+obelisk stylized | MattDonlan | https://sketchfab.com/3d-models/3f3ba2b746044e1ab84a272805e4688f | CC BY 4.0 | modified | 화산, 우주
+Snowman - Low Poly | Bharad | https://sketchfab.com/3d-models/1390c6cae6b34933a06a88502e284236 | CC BY 4.0 | modified | 설원
+Tombstones | Tiago Lopes | https://sketchfab.com/3d-models/047c28dfd28f4f9eb630bfd42dfeb910 | CC BY 4.0 | modified | 단풍숲
+Stylized Lantern | Izzy | https://sketchfab.com/3d-models/a1d81e3e271d47ee8ab7c9a5625eea47 | CC BY 4.0 | modified | 초원, 단풍숲, 설원
+Glowing Crystal | RunemarkStudio | https://sketchfab.com/3d-models/5cfc211a49164bf2835a121b5069ee08 | CC BY 4.0 | modified | 화산
+Pumpkin | Batuhan13 | https://sketchfab.com/3d-models/cc77931e16b740bf9c701ce0f82251ad | CC BY 4.0 | modified | 단풍숲
+Health Orb | itsmars | https://opengameart.org/content/health-orb-11 | CC0 | modified | 영혼 구슬
+Viking room | nigelgoh | https://sketchfab.com/3d-models/a49f1b8e4f5c4ecf9e1fe7d81915ad38 | CC BY 4.0 | modified | 카드 화면
+Dungeon | Yuliia Tsukanova | https://sketchfab.com/3d-models/bd2c1fccbd024760b8553a959e1a0c4b | CC BY 4.0 | modified | 보물 화면
+Throne room - Medieval Fantasy Challenge | tuturu | https://sketchfab.com/3d-models/6b9bd21610d4465d872bfcfe176e98e1 | CC BY 4.0 | modified | 훈장 화면
+Forge | Slam | https://sketchfab.com/3d-models/27f787c674e34678913e70d013176fb1 | CC BY 4.0 | modified | 오늘 화면
