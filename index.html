@@ -49,7 +49,7 @@ h1{font-size:84px}h1 small{display:block;margin-top:10px;font-size:26px;color:#f
     if (!(L.key in KNOW) && !(L.key in learned)) { learned[L.key] = up ? 1 : 0; fresh++; } S.used.push([L.key, up ? 1 : 0]); };
   // 그리기 직전: 참이면 이번에는 그리지 않는다(아직 만드는 중이고, 몇 장 늦게 나와도 되는 것)
   const hold = g => { if (!cur) return false; const L = cur.L; if (!L || L.st === 2) { if (real !== cur) { real = cur; raw.useProgram.call(g, cur); } return false; }
-    if (par && S.soft && (S.soft > 1 || L.soft)) { start(g, L); if (!done(g, L)) { S.skips++; return true; } }
+    if (par && S.soft && (S.soft > 1 && L.deep || L.soft)) { start(g, L); if (!done(g, L)) { S.skips++; return true; } }
     const t = performance.now(), had = L.st; finish(g, L); if (S.log) S.log.push([Math.round(t), Math.round((performance.now() - t) * 10) / 10, had, L.soft, L.src.slice(0, 700)]); return false; };
   P.detachShader && (raw.detachShader = P.detachShader);
   wrap('createProgram', o => function () { const p = o.call(this); if (gl !== this) { gl = this; par = !!this.getExtension('KHR_parallel_shader_compile'); } if (p) p.L = { p, st: 0, sh: [], locs: [], blk: [], look: 0, key: '', soft: false, src: '',
@@ -60,7 +60,7 @@ h1{font-size:84px}h1 small{display:block;margin-top:10px;font-size:26px;color:#f
   wrap('getShaderInfoLog', o => function (s) { return s.todo ? '' : o.call(this, s); });
   wrap('attachShader', o => function (p, s) { p.L.sh.push(s); o.call(this, p, s); });
   wrap('deleteShader', o => function (s) { if (s && s.todo) s.del = true; else if (s) o.call(this, s); });
-  wrap('linkProgram', () => function (p) { const L = p.L, t = L.sh.map(s => s.src || ''); S.asked++; L.src = t[1] || ''; L.key = sum(t[0] || '') + sum(t[1] || ''); L.soft = /\bm_soft\b/.test(L.src); const k = L.key in KNOW ? KNOW[L.key] : learned[L.key]; if (k === 0 || k === 1 && up) start(this, L); else if (k === 1) later.push(L); });
+  wrap('linkProgram', () => function (p) { const L = p.L, t = L.sh.map(s => s.src || ''); S.asked++; L.src = t[1] || ''; L.key = sum(t[0] || '') + sum(t[1] || ''); L.soft = /\bm_soft\b/.test(L.src); L.deep = /DISABLE_LIGHTMAP/.test(L.src); const k = L.key in KNOW ? KNOW[L.key] : learned[L.key]; if (k === 0 || k === 1 && up) start(this, L); else if (k === 1) later.push(L); });
   wrap('getProgramParameter', o => function (p, k) { return p.L && p.L.st < 2 ? k === LINK : o.call(this, p, k); });
   wrap('getProgramInfoLog', o => function (p) { return p.L && p.L.st < 2 ? '' : o.call(this, p); });
   wrap('getUniformLocation', o => function (p, n) { return o.call(this, p, n); });
@@ -247,8 +247,8 @@ HOST.banks = JSON.stringify({"a00":4,"a01":3,"a02":3,"a03":3,"a04":4,"a05":3,"a0
   HOST.sound = () => { if (!c) return '소리 장치 없음'; if (!ear) { ear = new AnalyserNode(c, { fftSize: 2048 }); end.connect(ear); } const d = new Float32Array(2048); ear.getFloatTimeDomainData(d); const peak = d.reduce((m, v) => Math.max(m, Math.abs(v)), 0); return [c.state, c.currentTime.toFixed(1) + '초', c.sampleRate, '크기 ' + peak.toFixed(2), '곡 ' + (now ? want : '없음'), hushed ? '꺼 둠' : '켜 둠', '되살림 ' + fixes, (navigator.audioSession || {}).type || '-'].join(' / '); };
 }
 // 압축해 둔 엔진(index.wasm.gz)과 게임 자료(index.pck.gz)를 받아서 푼다
-const FILE = {"index.wasm": "index.wasm.gz?v=1e4db4eed3", "index.pck": "index.pck.gz?v=e5dbbb5ec1", "rest.pck": "rest.pck.gz?v=4ee67c5354"};
-const SIZE = {"index.wasm": 9387768, "index.pck": 12870200, "rest.pck": 25160340}, REST = SIZE['rest.pck'], got = {}, plain = window.fetch.bind(window); delete SIZE['rest.pck'];
+const FILE = {"index.wasm": "index.wasm.gz?v=5b9d18ad63", "index.pck": "index.pck.gz?v=e5090438ef", "rest.pck": "rest.pck.gz?v=108b8380ee"};
+const SIZE = {"index.wasm": 9387768, "index.pck": 12870203, "rest.pck": 25160340}, REST = SIZE['rest.pck'], got = {}, plain = window.fetch.bind(window); delete SIZE['rest.pck'];
 const show = () => { const p = Object.keys(SIZE).reduce((a, k) => a + (got[k] || 0), 0) / Object.values(SIZE).reduce((a, b) => a + b, 0); fill.style.width = Math.min(100, p * 100) + '%'; msg.textContent = p < 1 ? '불러오는 중 ' + Math.floor(p * 100) + '%' : '전장 준비 중'; };
 async function unpack(name) { // 받는 대로 바로 푼다
   const res = await plain(FILE[name]); if (!res.ok) throw new Error(name + ' ' + res.status);
