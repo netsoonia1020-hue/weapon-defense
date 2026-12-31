@@ -1,5 +1,5 @@
 // 한 번 받은 큰 파일을 기기에 두어 다음부터 빨리 켜지고, 인터넷이 없어도 켜지게 한다
-const BOX = 'jongrandi', KEEP = ["index.js?v=7dbda3a579", "index.wasm.gz?v=4a634feb49", "index.pck.gz?v=37fb4bcaac", "rest.pck.gz?v=2b6baec248"]; // 지금 판의 큰 파일 주소. 여기에 없는 옛 파일은 지운다
+const BOX = 'jongrandi', KEEP = ["index.js?v=7dbda3a579", "index.wasm.gz?v=fb85440a1c", "index.pck.gz?v=4a296eeebb", "rest.pck.gz?v=e0d6bd2396"]; // 지금 판의 큰 파일 주소. 여기에 없는 옛 파일은 지운다
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(BOX).then(c => c.addAll(['./', 'cover.jpg'])).catch(() => {})); });
 self.addEventListener('activate', e => e.waitUntil((async () => {
   const c = await caches.open(BOX), ok = new Set(KEEP.map(u => new URL(u, registration.scope).href));
