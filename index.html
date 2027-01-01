@@ -247,8 +247,8 @@ HOST.banks = JSON.stringify({"a00":4,"a01":3,"a02":3,"a03":3,"a04":4,"a05":3,"a0
   HOST.sound = () => { if (!c) return '소리 장치 없음'; if (!ear) { ear = new AnalyserNode(c, { fftSize: 2048 }); end.connect(ear); } const d = new Float32Array(2048); ear.getFloatTimeDomainData(d); const peak = d.reduce((m, v) => Math.max(m, Math.abs(v)), 0); return [c.state, c.currentTime.toFixed(1) + '초', c.sampleRate, '크기 ' + peak.toFixed(2), '곡 ' + (now ? want : '없음'), hushed ? '꺼 둠' : '켜 둠', '되살림 ' + fixes, (navigator.audioSession || {}).type || '-'].join(' / '); };
 }
 // 압축해 둔 엔진(index.wasm.gz)과 게임 자료(index.pck.gz)를 받아서 푼다
-const FILE = {"index.wasm": "index.wasm.gz?v=d024426d0f", "index.pck": "index.pck.gz?v=2fffcd9d8c", "rest.pck": "rest.pck.gz?v=27cc15f6fa"};
-const SIZE = {"index.wasm": 9387768, "index.pck": 12981306, "rest.pck": 25160340}, REST = SIZE['rest.pck'], got = {}, plain = window.fetch.bind(window); delete SIZE['rest.pck'];
+const FILE = {"index.wasm": "index.wasm.gz?v=88bdc08089", "index.pck": "index.pck.gz?v=0d6e55b931", "rest.pck": "rest.pck.gz?v=03088c3c8e"};
+const SIZE = {"index.wasm": 9387768, "index.pck": 12982336, "rest.pck": 25160340}, REST = SIZE['rest.pck'], got = {}, plain = window.fetch.bind(window); delete SIZE['rest.pck'];
 const show = () => { const p = Object.keys(SIZE).reduce((a, k) => a + (got[k] || 0), 0) / Object.values(SIZE).reduce((a, b) => a + b, 0); fill.style.width = Math.min(100, p * 100) + '%'; msg.textContent = p < 1 ? '불러오는 중 ' + Math.floor(p * 100) + '%' : '전장 준비 중'; };
 async function unpack(name) { // 받는 대로 바로 푼다
   const res = await plain(FILE[name]); if (!res.ok) throw new Error(name + ' ' + res.status);
